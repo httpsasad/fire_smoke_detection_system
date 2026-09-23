@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuardianAI Enterprise - Fire & Smoke Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Top Navigation Header -->
+        <header>
+            <div class="logo">
+                <span class="icon">🔥</span>
+                <h1>Guardian<span>AI</span></h1>
+                <span class="version-tag">Enterprise v2.5</span>
+            </div>
+            <div class="header-right">
+                <button id="mute-alarm-btn" class="btn btn-mute">🔕 MUTE ALARM</button>
+                <a href="/api/reports/pdf" target="_blank" class="btn btn-pdf">📄 EXPORT PDF REPORT</a>
+                <div class="status-indicator">
+                    <div id="system-status" class="dot pulse"></div>
+                    <span id="status-text">System Active</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Dashboard Grid -->
+        <main>
+            <div class="dashboard-grid">
+                <!-- Video Stream & Analytics Section -->
+                <div class="main-column">
+                    <div class="card video-card">
+                        <div class="card-header">
+                            <div class="header-title">
+                                <h2>Surveillance Video Stream</h2>
+                                <span class="subtitle">Real-Time AI Detection & ROI Filtering</span>
+                            </div>
+                            <div class="cam-tabs">
+                                <button class="cam-btn active" data-cam="cam_1">Cam 1 (Primary)</button>
+                                <div class="badge live">● LIVE</div>
+                                <div class="badge ai">YOLOv8 AI</div>
+                            </div>
+                        </div>
+                        <div class="video-container">
+                            <img src="{{ url_for('video_feed') }}" alt="Surveillance Video Stream" id="video-stream">
+                        </div>
+                    </div>
+
+                    <!-- Analytics Chart Section -->
+                    <div class="card chart-card">
+                        <div class="card-header">
+                            <h2>Hourly Incident Analytics</h2>
+                            <span class="subtitle">24-Hour Threat Frequency Breakdown</span>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="analytics-chart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Snapshot History Log Card -->
+                    <div class="card logs-card">
+                        <div class="card-header">
+                            <h2>Detection History & Snapshots</h2>
+                            <button id="refresh-logs-btn" class="btn btn-secondary">Refresh History</button>
+                        </div>
+                        <div class="logs-container" id="logs">
+                            <div class="log-entry">
+                                <span>System initialized & ready for detection</span>
+                                <span class="time">Just now</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Side Control & Alert Panel -->
+                <div class="side-panel">
+                    <!-- Fire Alert Card -->
+                    <div class="card status-card" id="fire-alert">
+                        <div class="alert-icon">🔥</div>
+                        <div class="alert-info">
+                            <h3>Fire Alert Status</h3>
+                            <p id="fire-status">Clear</p>
+                        </div>
+                    </div>
+
+                    <!-- Smoke Alert Card -->
+                    <div class="card status-card" id="smoke-alert">
+                        <div class="alert-icon">💨</div>
+                        <div class="alert-info">
+                            <h3>Smoke Alert Status</h3>
+                            <p id="smoke-status">Clear</p>
+                        </div>
+                    </div>
+
+                    <!-- Alarm Silence Banner -->
+                    <div id="silence-banner" class="silence-banner hidden">
+                        🔕 Siren Silenced for 2 Minutes
+                    </div>
+
+                    <!-- Settings & Control Panel Card -->
+                    <div class="card settings-card">
+                        <div class="card-header">
+                            <h2>System Controls</h2>
+                        </div>
+                        <div class="settings-group">
+                            <!-- Audio Alarm Toggle -->
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <span class="setting-label">Audio Siren Alarm</span>
+                                    <span class="setting-desc">Play sound alert on detection</span>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="toggle-audio" checked>
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+
+                            <!-- Hybrid HSV Mode Toggle -->
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <span class="setting-label">HSV Color Fallback</span>
+                                    <span class="setting-desc">Combine HSV thresholding with YOLO</span>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="toggle-hybrid" checked>
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+
+                            <!-- Email Alert Toggle -->
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <span class="setting-label">Email Notifications</span>
+                                    <span class="setting-desc">Send snapshot alerts via SMTP</span>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="toggle-email">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+
+                            <!-- Telegram Alert Toggle -->
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <span class="setting-label">Telegram Alerts</span>
+                                    <span class="setting-desc">Send instant bot alert photos</span>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="toggle-telegram">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+
+                            <!-- Sensitivity Threshold Slider -->
+                            <div class="setting-item slider-item">
+                                <div class="setting-info">
+                                    <span class="setting-label">Confidence Sensitivity: <strong id="conf-val">40%</strong></span>
+                                </div>
+                                <input type="range" id="confidence-range" min="10" max="90" value="40" class="range-input">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 GuardianAI Safety Systems | Engineered with OpenCV, YOLOv8 & Flask</p>
+        </footer>
+    </div>
+
+    <!-- Snapshot Image Modal -->
+    <div id="image-modal" class="modal">
+        <span class="close-modal" id="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img" alt="Snapshot Detail">
+        <div id="caption"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

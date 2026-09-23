@@ -1,0 +1,234 @@
+[
+  {
+    "timestamp": "2026-09-23 20:49:56",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_204956.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:49:53",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_204953.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:49:50",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_204950.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:49:47",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_204947.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:49:43",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_204943.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:39:29",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203929.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:39:26",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203926.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:39:23",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203923.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:39:20",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203920.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:39:17",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203917.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:39:14",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203914.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:39:11",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203911.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:39:08",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203908.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:39:05",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203905.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:39:02",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203902.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:59",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203858.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:55",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203855.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:52",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203852.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:49",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203849.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:46",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203846.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:43",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203843.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:40",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203840.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:37",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203837.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:34",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203834.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:31",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203831.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:28",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203828.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:25",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203825.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:22",
+    "fire": true,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203822.jpg"
+  },
+  {
+    "timestamp": "2026-09-23 20:38:19",
+    "fire": false,
+    "smoke": true,
+    "confidence": 0.85,
+    "detections_count": 0,
+    "image_path": "E:\\computer vision\\fire_smoke_detection_system\\fire_smoke_detection_system\\detections\\detection_20260923_203819.jpg"
+  }
+]
